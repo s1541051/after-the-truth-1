@@ -1,0 +1,1335 @@
+[
+  {
+    "stage_id": "stage_1",
+    "stage_title": {
+      "zh": "第一階段｜察覺與校安通報",
+      "en": "Stage 1 | Awareness & Campus Safety Notification"
+    },
+    "scene_id": "scene_1_1",
+    "scene_number": "1.1",
+    "title": {
+      "zh": "宿舍房間：同理陪伴與傾聽",
+      "en": "Dormitory Room — Empathetic Listening & Support"
+    },
+    "location": {
+      "zh": "學生宿舍（進德校區宿舍區）",
+      "en": "Student Dormitory (Jinde Dormitory Zone)"
+    },
+    "mapLocationId": "dormitory_room",
+    "background": "dormitory_room",
+    "ambientAudioLabel": {
+      "zh": "夜晚宿舍環境音・鍵盤敲擊與訊息提示",
+      "en": "Quiet night dorm ambiance · keyboard taps & phone chimes"
+    },
+    "characters": ["xiao_yu", "xiao_xun"],
+    "sceneDescription": {
+      "zh": "夜深了，進德校區宿舍樓層逐漸安靜下來。小宇整理完學生自治文件回到房間，看見室友小薰獨自坐在書桌前，螢幕微光映在臉上，雙手緊握著手機。",
+      "en": "Late at night, the Jinde dorm floor grows quiet. Xiao Yu returns from student leadership duties and finds her roommate Xiao Xun sitting alone under a warm desk lamp, gripping her phone tightly."
+    },
+    "dialogue": [
+      {
+        "id": "d_1_1_1",
+        "speaker": "xiao_yu",
+        "expression": "worried",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "sad",
+        "dialogue_zh": "我回來了……咦，小薰，現在都快十二點了，你怎麼還沒去洗澡休息？桌上的便當好像也只動了一兩口。",
+        "dialogue_en": "I'm back... Huh, Xiao Xun? It's almost midnight—why haven't you gotten ready for bed yet? You barely touched your dinner either."
+      },
+      {
+        "id": "d_1_1_2",
+        "speaker": "xiao_xun",
+        "expression": "worried",
+        "secondaryCharacter": "xiao_yu",
+        "secondaryExpression": "worried",
+        "dialogue_zh": "啊、你回來了。沒事啦，只是剛剛滑手機的時候，看到班上群組在討論分組報告的事情而已。",
+        "dialogue_en": "Oh, you're back. It's nothing... I was just scrolling through the class group chat about group assignments."
+      },
+      {
+        "id": "d_1_1_3",
+        "speaker": "xiao_yu",
+        "expression": "worried",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "sad",
+        "dialogue_zh": "可是這幾天我發現你好像不太一樣。以前我們下課還會一起去餐廳吃晚餐，這禮拜你卻總是等大家睡了才回宿舍，連走廊遇到同班同學也低著頭走過去。",
+        "dialogue_en": "I've noticed things feel different this week, though. We used to grab dinner together after class, but lately you wait until late to come back, and you avoid eye contact when passing classmates in the hall."
+      },
+      {
+        "id": "d_1_1_4",
+        "speaker": "xiao_xun",
+        "expression": "sad",
+        "secondaryCharacter": "xiao_yu",
+        "secondaryExpression": "sympathetic",
+        "dialogue_zh": "……我有表現得這麼明顯嗎？我原本想說忍一忍就過去了，不要把麻煩帶給別人。",
+        "dialogue_en": "...Was it that obvious? I kept telling myself to just put up with it and wait for it to blow over so I wouldn't bother anyone."
+      },
+      {
+        "id": "d_1_1_5",
+        "speaker": "xiao_yu",
+        "expression": "sympathetic",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "sad",
+        "dialogue_zh": "這不是麻煩。我們是室友，也是朋友啊。如果你不想馬上說細節也沒關係，只是我看你手機震動一下就整個人繃緊，真的會擔心你。",
+        "dialogue_en": "You're never a bother. We're roommates and friends. You don't have to share every detail right away, but seeing you tense up every time your phone buzzes really worries me."
+      },
+      {
+        "id": "d_1_1_6",
+        "speaker": "xiao_xun",
+        "expression": "sad",
+        "secondaryCharacter": "xiao_yu",
+        "secondaryExpression": "angry",
+        "dialogue_zh": "其實……這兩週班上有幾個同學一直在群組裡拿我的穿搭和說話方式開玩笑。一開始只是學我講話的語氣，後來連分組名單都故意把我踢到邊緣，昨晚甚至有人在宿舍交誼廳外小聲笑說『跟她一組很怪』……",
+        "dialogue_en": "Actually... for the past two weeks, a few classmates keep mocking my outfits and the way I speak in the group chat. At first they just imitated my voice, then they pushed me out of project groups. Last night someone outside the dorm lounge whispered that 'pairing up with her is weird'..."
+      },
+      {
+        "id": "d_1_1_7",
+        "speaker": "xiao_xun",
+        "expression": "sad",
+        "secondaryCharacter": "xiao_yu",
+        "secondaryExpression": "sympathetic",
+        "dialogue_zh": "我每次試著問『是不是我哪裡做不好』，他們就回一句『想太多了吧，開個玩笑而已』。我現在每天走回進德宿舍區，手心都在冒汗，甚至開始懷疑是不是真的是我太玻璃心……",
+        "dialogue_en": "Whenever I ask if I did something wrong, they just reply, 'You're overthinking, it's just a joke.' Now my palms sweat every time I walk back to the dorms, and I keep wondering if I'm just being too sensitive..."
+      },
+      {
+        "id": "d_1_1_8",
+        "speaker": "xiao_yu",
+        "expression": "angry",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "worried",
+        "dialogue_zh": "（小宇心裡一震，身為宿舍房長又常參與校內事務，一股想立刻替好友討回公道的衝動湧上心頭——但看著眼眶泛紅、仍在發抖的小薰，小宇提醒自己先深呼吸冷靜下來。）",
+        "dialogue_en": "(Xiao Yu feels a surge of indignation as both a friend and dorm floor leader—wanting to step in and confront them right away—but looking at Xiao Xun trembling, she reminds herself to pause and stay grounded.)"
+      }
+    ],
+    "decisionTitle": {
+      "zh": "決策點 1｜陪伴者的第一時間回應",
+      "en": "Decision 1 | Supporter's Initial Response"
+    },
+    "decisionPrompt": {
+      "zh": "面對小薰鼓起勇氣說出的困擾，身為室友兼朋友的小宇，第一時間應該如何回應？",
+      "en": "Xiao Xun just gathered the courage to share what she is going through. How should Xiao Yu respond first?"
+    },
+    "choices": [
+      {
+        "id": "dec1_a",
+        "label": {
+          "zh": "選項 A｜強制行動",
+          "en": "Option A | Forced Action"
+        },
+        "text": {
+          "zh": "「這太過份了！我現在就去班上群組公布這件事，明天直接帶你去性平會檢舉他們！」",
+          "en": "\"This is unacceptable! I'm going to expose this in the class group chat right now and take you to the Gender Equality Committee to file a complaint tomorrow!\""
+        },
+        "isRecommended": false,
+        "isBlockingError": true,
+        "feedbackTitle": {
+          "zh": "小薰感到恐慌與不安 — 請重新思考陪伴者的立場",
+          "en": "Xiao Xun feels overwhelmed and anxious — Reconsider your approach"
+        },
+        "feedbackPoints": [
+          {
+            "zh": "不應在未經同意下擅自公開當事人的私人資訊或事件細節。",
+            "en": "Never disclose the person's private experiences or details publicly without consent."
+          },
+          {
+            "zh": "不應急著替當事人決定是否要檢舉或申請調查。",
+            "en": "Do not decide on behalf of the person whether to file a complaint or report."
+          },
+          {
+            "zh": "應尊重當事人的自主權與準備步調，並嚴守保密原則。",
+            "en": "Respect the person's autonomy and pace while maintaining confidentiality."
+          }
+        ],
+        "nextDialogueFollowup": [
+          {
+            "id": "d_1_1_a_fb",
+            "speaker": "xiao_xun",
+            "expression": "surprised",
+            "secondaryCharacter": "xiao_yu",
+            "secondaryExpression": "worried",
+            "dialogue_zh": "等、等一下！如果現在在群組公開，大家一定會知道是我說的……我還沒準備好……",
+            "dialogue_en": "W-Wait! If you post about it in the group chat now, everyone will know I told you... I'm not ready for that..."
+          }
+        ]
+      },
+      {
+        "id": "dec1_b",
+        "label": {
+          "zh": "選項 B｜同理傾聽",
+          "en": "Option B | Empathetic Listening"
+        },
+        "text": {
+          "zh": "「聽到你遇到這種事我很心疼。這不是你的錯，謝謝你願意跟我說。不論你最後決定怎麼做，我都會陪著你，我們可以先一起了解學校有哪些資源可以協助你。」",
+          "en": "\"I'm so sorry you're going through this. It is not your fault, and thank you for trusting me. Whatever you decide, I will stay beside you—we can first explore what campus resources exist.\""
+        },
+        "isRecommended": true,
+        "isBlockingError": false,
+        "feedbackTitle": {
+          "zh": "回應獲得信任｜尊重自主權與保密原則",
+          "en": "Trust Built | Respecting Autonomy & Confidentiality"
+        },
+        "feedbackPoints": [
+          {
+            "zh": "小薰逐漸放下戒心，願意與小宇一起了解校內資源，而不是被迫立刻做出重大決定。",
+            "en": "Xiao Xun lowers her guard and feels safe exploring campus resources together without pressure."
+          },
+          {
+            "zh": "當事人權益保障 +15 · 程序合規性 +10",
+            "en": "Victim Rights Protection +15 · Procedural Compliance +10"
+          }
+        ],
+        "scoreKey": "decision_1_listening",
+        "scoreDelta": { "rights": 15, "procedural": 10 },
+        "scoreReason": {
+          "zh": "第一時間選擇同理傾聽、不責怪當事人，並承諾尊重她的決定與保密。",
+          "en": "Responded with empathetic listening, zero blame, confidentiality, and respect for autonomy."
+        },
+        "nextDialogueFollowup": [
+          {
+            "id": "d_1_1_b_fb1",
+            "speaker": "xiao_xun",
+            "expression": "sympathetic",
+            "secondaryCharacter": "xiao_yu",
+            "secondaryExpression": "sympathetic",
+            "dialogue_zh": "……謝謝你沒有急著衝出去替我吵架，也沒有說我想太多。這件事我一直不敢跟家人講，也不敢在網路上發問。",
+            "dialogue_en": "...Thank you for not rushing out to pick a fight for me, and for not telling me I'm overreacting. I've been too afraid to tell my family or ask anyone online."
+          },
+          {
+            "id": "d_1_1_b_fb2",
+            "speaker": "xiao_yu",
+            "expression": "supportive",
+            "secondaryCharacter": "xiao_xun",
+            "secondaryExpression": "supportive",
+            "dialogue_zh": "放心，沒有你的同意，我一個字都不會往外說。如果只是先陪你去校安中心跟白沙大樓的窗口問清楚「有哪些選擇」，沒有一定要馬上填什麼申請，你明天願意跟我一起去嗎？",
+            "dialogue_en": "I promise I won't breathe a word without your consent. Tomorrow, if we just go ask Campus Safety and the Baisha Building offices what your options are—with zero obligation to file anything—would you want me to come with you?"
+          },
+          {
+            "id": "d_1_1_b_fb3",
+            "speaker": "xiao_xun",
+            "expression": "happy",
+            "secondaryCharacter": "xiao_yu",
+            "secondaryExpression": "supportive",
+            "dialogue_zh": "嗯……如果有人陪我先去聽聽看流程是什麼，我覺得自己好像沒那麼害怕了。今晚先好好睡一覺吧。",
+            "dialogue_en": "Yeah... knowing someone is walking in with me just to hear how things work makes it feel a lot less scary. Let's both get some rest tonight."
+          }
+        ]
+      },
+      {
+        "id": "dec1_c",
+        "label": {
+          "zh": "選項 C｜先查規定與通報管道",
+          "en": "Option C | Check Campus Rules & Channels First"
+        },
+        "text": {
+          "zh": "「我先幫你整理好校安中心和性平會的規定與聯絡窗口，明天一早我們直接過去照流程處理，情緒的事晚一點再慢慢聊。」",
+          "en": "\"Let me gather the Campus Safety and GEC rules and office contacts first—we can go follow procedures straight away tomorrow morning and talk feelings later.\""
+        },
+        "isRecommended": true,
+        "isBlockingError": false,
+        "feedbackTitle": {
+          "zh": "程序導向回應｜資訊明確但尚未充分情感傾聽",
+          "en": "Procedure-Focused Response | Clear Info, Less Emotional Space"
+        },
+        "feedbackPoints": [
+          {
+            "zh": "小宇迅速整理了校內單位與程序窗口，展現遵守校園制度與保密的意識。",
+            "en": "Xiao Yu quickly prepares campus contacts and procedural info while maintaining confidentiality."
+          },
+          {
+            "zh": "不過因為急著切入流程、尚未充分安撫與傾聽，小薰心中仍有些忐忑。",
+            "en": "However, jumping straight to procedures without deeper emotional reassurance leaves Xiao Xun a bit uneasy."
+          },
+          {
+            "zh": "程序合規性 +15 · 當事人權益保障 +5（未觸發同理傾聽紀錄）",
+            "en": "Procedural Compliance +15 · Victim Rights +5 (Listening Support not completed)"
+          }
+        ],
+        "scoreKey": "decision_1_procedural",
+        "scoreDelta": { "procedural": 15, "rights": 5 },
+        "scoreReason": {
+          "zh": "優先盤點校園程序與窗口資訊並守住保密界線，但較少停留於情感傾聽。",
+          "en": "Prioritized procedural information and confidentiality while offering less emotional listening."
+        },
+        "nextDialogueFollowup": [
+          {
+            "id": "d_1_1_c_fb1",
+            "speaker": "xiao_xun",
+            "expression": "confused",
+            "secondaryCharacter": "xiao_yu",
+            "secondaryExpression": "thinking",
+            "dialogue_zh": "啊……這麼快就要先看規定和窗口嗎？好、好吧，照規定先問清楚應該比較不會出錯。",
+            "dialogue_en": "Oh... straight to checking rules and offices already? Okay... following the formal rules first will probably keep us from messing up."
+          },
+          {
+            "id": "d_1_1_c_fb2",
+            "speaker": "xiao_yu",
+            "expression": "serious",
+            "secondaryCharacter": "xiao_xun",
+            "secondaryExpression": "worried",
+            "dialogue_zh": "放心，沒有你的同意我不會對外提起。我們明天先去白沙大樓把校安與性平程序確認清楚，至少先把資訊掌握在自己手上。",
+            "dialogue_en": "Don't worry, I won't tell anyone without your consent. Tomorrow we'll walk into Baisha Building to clarify Campus Safety and GEC procedures so we have the facts first."
+          }
+        ]
+      }
+    ],
+    "checkpoint": {
+      "id": "cp_1",
+      "title": {
+        "zh": "知識卡 01｜旁觀者陪伴原則",
+        "en": "Knowledge Card 01 | Principles of Supportive Companionship"
+      },
+      "subtitle": {
+        "zh": "CHECKPOINT 1",
+        "en": "CHECKPOINT 1"
+      },
+      "summary": {
+        "zh": "傾聽、相信、不指責、不擅自代為決策，並守護秘密保持義務。",
+        "en": "Listen, believe, do not blame, do not decide on behalf of the person, and respect confidentiality."
+      },
+      "keyPoints": [
+        {
+          "zh": "不急著在公開場域替當事人發言或揭露資訊，避免造成二次傷害或壓力。",
+          "en": "Avoid speaking out publicly or sharing private details without consent to prevent added harm."
+        },
+        {
+          "zh": "陪伴者的角色是提供安全感與資源資訊，把選擇權交還給當事人。",
+          "en": "A companion provides safety and resource options while keeping decision power with the person involved."
+        }
+      ]
+    },
+    "sceneCompletionScoreKey": "scene_1_1_done",
+    "sceneCompletionProgress": 10,
+    "sceneCompletionReason": {
+      "zh": "完成宿舍房間情境與陪伴者第一時間回應演練。",
+      "en": "Completed the Dormitory Room scenario and initial empathetic support decision."
+    },
+    "next_scene": "scene_1_2"
+  },
+  {
+    "stage_id": "stage_1",
+    "stage_title": {
+      "zh": "第一階段｜察覺與校安通報",
+      "en": "Stage 1 | Awareness & Campus Safety Notification"
+    },
+    "scene_id": "scene_1_2",
+    "scene_number": "1.2",
+    "title": {
+      "zh": "校安中心：校安通報與客觀陳述",
+      "en": "Campus Safety Center — Notification & Objective Statements"
+    },
+    "location": {
+      "zh": "國立彰化師範大學校安中心（白沙大樓東側 1F）",
+      "en": "NCUE Campus Safety Center (Baisha East 1F)"
+    },
+    "mapLocationId": "campus_safety",
+    "background": "campus_safety",
+    "bannerNotice": {
+      "zh": "通報時限提醒：企劃參考「24 小時內校安通報」主要規範依法負有通報責任之學校人員（如教師、職員、行政人員），並非所有學生皆有相同法定通報義務；實際期限以現行法規及學校公告為準。",
+      "en": "Notification Timing Note: The 24-hour Campus Safety Report duty primarily applies to legally mandated school personnel (faculty and staff), not all students equally. Refer to current regulations and official school policy."
+    },
+    "characters": ["xiao_yu", "xiao_xun", "safety_officer"],
+    "sceneDescription": {
+      "zh": "隔天上午，陽光灑進進德校區正門與椰林大道。小宇陪著略微緊張的小薰走進白沙大樓東側一樓的校安中心，值勤專員請她們坐下並倒了兩杯溫水。",
+      "en": "The next morning, sunlight fills NCUE's main gate and Palm Avenue. Xiao Yu walks with a nervous Xiao Xun into the Campus Safety Center on Baisha Building East 1F, where the officer offers them seats and warm water."
+    },
+    "dialogue": [
+      {
+        "id": "d_1_2_1",
+        "speaker": "xiao_xun",
+        "expression": "worried",
+        "secondaryCharacter": "xiao_yu",
+        "secondaryExpression": "supportive",
+        "dialogue_zh": "（小聲）小宇，我們走進校安中心，會不會代表事情已經鬧大了？我其實還不確定要不要讓對方被懲處……",
+        "dialogue_en": "(Quietly) Xiao Yu, does walking into Campus Safety mean things are blowing up? I'm honestly still not sure if I want anyone punished..."
+      },
+      {
+        "id": "d_1_2_2",
+        "speaker": "safety_officer",
+        "expression": "supportive",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "worried",
+        "dialogue_zh": "小宇、小薰你們好，請坐不用緊張。我先說明一下大家最常誤解的地方：進來諮詢或做校安紀錄，並不是在『提告』或『馬上處分誰』。",
+        "dialogue_en": "Hello Xiao Yu and Xiao Xun, please sit and take a breath. Let me clear up the most common misconception right away: coming here or logging a safety report does NOT mean 'suing' or 'immediately punishing' anyone."
+      },
+      {
+        "id": "d_1_2_3",
+        "speaker": "safety_officer",
+        "expression": "serious",
+        "secondaryCharacter": "xiao_yu",
+        "secondaryExpression": "thinking",
+        "dialogue_zh": "依據規定，學校依法負有通報責任的人員在知悉疑似校園安全或性別事件時，必須在時限內進行校安通報，好讓校內安全與輔導機制能及時接住學生；但它不等同於正式提出性平調查申請。",
+        "dialogue_en": "Under regulations, legally mandated school personnel must file a Campus Safety Report when learning of a suspected incident so safety and care support can be activated promptly—but it is separate from a formal gender equity investigation application."
+      },
+      {
+        "id": "d_1_2_4",
+        "speaker": "xiao_xun",
+        "expression": "confused",
+        "secondaryCharacter": "safety_officer",
+        "secondaryExpression": "supportive",
+        "dialogue_zh": "原來校安通報主要是讓學校知道有安全需求、而且資料會保密……那請問如果連我們都還在整理情況，通報表上的『事件經過』該怎麼寫才對呢？",
+        "dialogue_en": "So Campus Safety Notification mainly ensures the school stays alert to safety needs while keeping things confidential... Then how should the 'incident description' on the form be written?"
+      },
+      {
+        "id": "d_1_2_5",
+        "speaker": "xiao_yu",
+        "expression": "angry",
+        "secondaryCharacter": "safety_officer",
+        "secondaryExpression": "serious",
+        "dialogue_zh": "專員您好，我昨天聽小薰講完其實也很生氣，差點想用很重的字眼形容對方。在填寫這種行政紀錄時，寫法上有什麼必須注意的原則嗎？",
+        "dialogue_en": "Officer, hearing Xiao Xun's story last night made me pretty angry too—I almost wanted to use strong words about the other students. Are there specific rules on how administrative records should be phrased?"
+      },
+      {
+        "id": "d_1_2_6",
+        "speaker": "safety_officer",
+        "expression": "serious",
+        "secondaryCharacter": "xiao_yu",
+        "secondaryExpression": "thinking",
+        "dialogue_zh": "問得非常好！行政紀錄最重要的就是「客觀、具體、可核對」。如果寫進情緒指控或推測動機，反而會模糊焦點。接下來你們可以試著看看兩份模擬陳述，分辨哪一份才符合通報規範。",
+        "dialogue_en": "Great question! Administrative records rely on objective, concrete, verifiable facts. Adding emotional accusations or guessed motives clouds what actually needs protection. Let's practice distinguishing objective writing from guesswork."
+      }
+    ],
+    "interactiveActivity": "safety_form",
+    "postActivityDialogue": [
+      {
+        "id": "d_1_2_post1",
+        "speaker": "safety_officer",
+        "expression": "supportive",
+        "secondaryCharacter": "xiao_yu",
+        "secondaryExpression": "supportive",
+        "dialogue_zh": "寫得非常清楚。記錄可核對的時間、地點、具體言行與當事人目前的焦慮需求，不加入臆測或情緒標籤，才能讓後續承接單位準確評估協助方向。",
+        "dialogue_en": "Very clear. Logging verifiable dates, locations, specific actions, and the student's current safety needs—without speculation—helps downstream support units act accurately and fairly."
+      },
+      {
+        "id": "d_1_2_post2",
+        "speaker": "safety_officer",
+        "expression": "default",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "supportive",
+        "dialogue_zh": "另外也提醒你們，彰師大校安中心 24 小時都有專線與值勤人員（0933-415409）；接下來如果小薰想進一步知道『申請調查』和『檢舉』差在哪裡，可以上白沙大樓二樓的性平會辦公室聽聽看。",
+        "dialogue_en": "Also remember our 24-hour Campus Safety hotline is always available (0933-415409). Next, if Xiao Xun wants to learn the exact difference between an Investigation Application and Reporting, we can head up to the GEC Office on Baisha 2F."
+      }
+    ],
+    "checkpoint": {
+      "id": "cp_2",
+      "title": {
+        "zh": "知識卡 02｜校安通報與客觀事實陳述",
+        "en": "Knowledge Card 02 | Campus Safety Notification & Objective Language"
+      },
+      "subtitle": {
+        "zh": "CHECKPOINT 2",
+        "en": "CHECKPOINT 2"
+      },
+      "summary": {
+        "zh": "校安通報目的是啟動校園安全與關懷機制，不同於正式性平申請調查；填寫紀錄應以客觀可確認的事實為主。",
+        "en": "Campus Safety Notification activates safety and care mechanisms—separate from a formal investigation application—and relies on objective, verifiable facts."
+      },
+      "keyPoints": [
+        {
+          "zh": "記錄具體時間、地點、行為及對象，避免使用「性格惡劣」、「故意」等主觀推論字眼。",
+          "en": "Record specific dates, places, words, and behaviors instead of subjective labels like 'malicious'."
+        },
+        {
+          "zh": "法定 24 小時通報義務主要針對學校教育及行政人員，學生前往諮詢不必因擔心時限而卻步。",
+          "en": "Statutory 24-hour reporting duties bind designated school personnel, not students seeking help."
+        }
+      ],
+      "legalReminder": {
+        "zh": "本遊戲表單僅為教育模擬練習，不得作為正式行政文件；法規期限請以現行法規與學校公告為準。",
+        "en": "Simulated forms are strictly educational and not official university documents."
+      }
+    },
+    "sceneCompletionScoreKey": "scene_1_2_done",
+    "sceneCompletionProgress": 10,
+    "sceneCompletionReason": {
+      "zh": "完成校安通報目的理解與模擬通報表練習。",
+      "en": "Completed Campus Safety Center consultation and notification form practice."
+    },
+    "next_scene": "scene_2_1"
+  },
+  {
+    "stage_id": "stage_2",
+    "stage_title": {
+      "zh": "第二階段｜性平會諮詢與申請調查",
+      "en": "Stage 2 | GEC Consultation & Investigation"
+    },
+    "scene_id": "scene_2_1",
+    "scene_number": "2.1",
+    "title": {
+      "zh": "性平會辦公室：管道辨識與權益選擇",
+      "en": "GEC Office — Channel Selection & Rights"
+    },
+    "location": {
+      "zh": "性別平等教育委員會辦公室（白沙大樓 2F）",
+      "en": "Gender Equality Committee Office (Baisha 2F)"
+    },
+    "mapLocationId": "gec_office",
+    "background": "gec_office",
+    "characters": ["xiao_yu", "xiao_xun", "gec_officer"],
+    "sceneDescription": {
+      "zh": "沿著白沙大樓階梯來到二樓副校長室斜對面的性平會辦公室。環境安靜明亮，性平會承辦人拿出一份淺色流程手冊，請她們先自在坐下。",
+      "en": "Up the stairs of Baisha Building to the 2nd-floor GEC Office across from the Vice President's Office, the environment is quiet and welcoming. The GEC Officer sets out a procedural handbook without rushing them."
+    },
+    "dialogue": [
+      {
+        "id": "d_2_1_1",
+        "speaker": "gec_officer",
+        "expression": "supportive",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "worried",
+        "dialogue_zh": "歡迎你們上來。很多同學第一次推開性平會的門時都會非常緊張，以為一旦走進來就一定要立刻簽署調查書，其實完全不是這樣。",
+        "dialogue_en": "Welcome in. Many students feel tense the first time they open this door, assuming walking in means immediately signing formal paperwork. That isn't the case at all."
+      },
+      {
+        "id": "d_2_1_2",
+        "speaker": "xiao_xun",
+        "expression": "confused",
+        "secondaryCharacter": "gec_officer",
+        "secondaryExpression": "sympathetic",
+        "dialogue_zh": "承辦人您好，我想請問如果只是言語嘲笑和宿舍排擠，沒有肢體接觸，也屬於性平會可以諮詢的範圍嗎？",
+        "dialogue_en": "Hello. May I ask—if it's verbal mockery about gender expression and dorm exclusion without physical contact, does that still fall under what GEC can advise on?"
+      },
+      {
+        "id": "d_2_1_3",
+        "speaker": "gec_officer",
+        "expression": "serious",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "thinking",
+        "dialogue_zh": "是的。涉及性別氣質、性別特質或使人感到敵意、受排擠的言行，都在校園性別平等教育與防範機制關注的範圍內；我們也會先傾聽你的感受與需求，再依程序說明。",
+        "dialogue_en": "Yes. Remarks or exclusion targeting someone's gender expression or creating a hostile environment are within the scope of campus gender equality protections. We start by listening to your situation and needs."
+      },
+      {
+        "id": "d_2_1_4",
+        "speaker": "xiao_yu",
+        "expression": "confused",
+        "secondaryCharacter": "gec_officer",
+        "secondaryExpression": "thinking",
+        "dialogue_zh": "那「申請調查」跟「檢舉」到底有什麼不一樣？像我是小薰的室友，如果我替她去檢舉，跟她自己申請調查，結果或權利會有差別嗎？",
+        "dialogue_en": "Then what is the exact difference between 'Application for Investigation' and 'Reporting'? As Xiao Xun's roommate, if I file a report on her behalf instead of her applying herself, does that change things?"
+      },
+      {
+        "id": "d_2_1_5",
+        "speaker": "gec_officer",
+        "expression": "supportive",
+        "secondaryCharacter": "xiao_yu",
+        "secondaryExpression": "thinking",
+        "dialogue_zh": "這是非常關鍵的問題！不同身分的人提出案件，適用的法定名稱、程序通知與參與權利各有不同。這份比較表整理了兩者的核心差異，你們可以先並排比較清楚，再討論小薰此刻想探索哪一個方向。",
+        "dialogue_en": "That's a crucial question! Depending on who submits the case, the legal channel, written notice rules, and participation rights differ. Let's review this side-by-side comparison table before deciding what direction to explore."
+      }
+    ],
+    "interactiveActivity": "channel_comparison",
+    "decisionTitle": {
+      "zh": "決策點 2｜管道與權益理解選擇",
+      "en": "Decision 2 | Understanding Channels & Making an Informed Choice"
+    },
+    "decisionPrompt": {
+      "zh": "閱讀比較表後，請為小薰與小宇選擇本次諮詢要進一步了解與採行的程序方向：",
+      "en": "After reviewing the comparison table, select the procedural path to explore further with the GEC Officer:"
+    },
+    "choices": [
+      {
+        "id": "dec2_a",
+        "label": {
+          "zh": "選項 A｜了解「檢舉」管道與適用規定",
+          "en": "Option A | Explore the 'Reporting' Channel & Rules"
+        },
+        "text": {
+          "zh": "詢問若由第三人（例如同學或師長）提出「檢舉」，程序上與當事人親自申請有什麼不同、檢舉人有哪些身分與程序規定？",
+          "en": "Ask how a third-party 'Report' works procedurally, and what rules apply depending on the reporter's role."
+        },
+        "isRecommended": true,
+        "isBlockingError": false,
+        "feedbackTitle": {
+          "zh": "管道釐清｜檢舉與申請調查各有適用身分與程序",
+          "en": "Channel Clarified | Role & Procedure Depend on Context"
+        },
+        "feedbackPoints": [
+          {
+            "zh": "檢舉與申請調查並非簡單的「對與錯」，而是依照提出者是否為事件當事人（被害人）及法定資格來區分。",
+            "en": "Reporting vs. Application is not right-vs-wrong; it depends on whether the filer is the affected person or a third party."
+          },
+          {
+            "zh": "不能簡化認定所有檢舉人都沒有任何程序權利；部分情形下依法仍應給予適當通知與處理說明，實際權利須依現行《性平法》核對。",
+            "en": "One should not assume reporters have zero procedural rights; specific notices and rights depend on current regulations."
+          },
+          {
+            "zh": "承辦人同步說明了若小薰希望主導後續程序與取得完整程序通知，也可以當事人身分評估提出申請調查。",
+            "en": "The officer also explains how Xiao Xun can evaluate filing an Application for Investigation if she wishes to participate as the applicant."
+          }
+        ],
+        "scoreKey": "decision_2_channel",
+        "scoreDelta": { "procedural": 10, "rights": 10 },
+        "scoreReason": {
+          "zh": "透過管道比較了解檢舉與申請調查的身分差異與對應權益，不以單一標準強加於當事人。",
+          "en": "Reviewed channel differences carefully without imposing a single rigid expectation on the student."
+        },
+        "nextDialogueFollowup": [
+          {
+            "id": "d_2_1_a_fb1",
+            "speaker": "gec_officer",
+            "expression": "supportive",
+            "secondaryCharacter": "xiao_xun",
+            "secondaryExpression": "thinking",
+            "dialogue_zh": "很細心的提問！無論是由第三人檢舉，或由小薰以當事人身分提出申請調查，學校在受理審查階段都會依法評估，並向適格者發送書面通知、說明保密義務。",
+            "dialogue_en": "That's a very thoughtful question! Whether initiated via a third-party report or by Xiao Xun's own application, the committee reviews intake carefully, issues formal notices to eligible parties, and enforces strict confidentiality."
+          },
+          {
+            "id": "d_2_1_a_fb2",
+            "speaker": "xiao_xun",
+            "expression": "supportive",
+            "secondaryCharacter": "xiao_yu",
+            "secondaryExpression": "supportive",
+            "dialogue_zh": "聽完後我比較放心了，原來不會因為我們來諮詢就被強制走某一種程序。我想先了解如何保存我手機裡的群組對話紀錄，再做決定。",
+            "dialogue_en": "I feel much more at ease knowing nobody is forcing a single path on us just because we asked. Next, I want to make sure I preserve the group chat records properly before deciding."
+          }
+        ]
+      },
+      {
+        "id": "dec2_b",
+        "label": {
+          "zh": "選項 B｜由當事人評估「申請調查」與權益",
+          "en": "Option B | Evaluate 'Application for Investigation' as Person Involved"
+        },
+        "text": {
+          "zh": "由小薰以當事人身分向承辦人了解申請資格、調查程序、保密規範與可獲得的協助，再自主決定是否提出正式申請。",
+          "en": "Have Xiao Xun learn about applicant eligibility, investigation procedures, confidentiality, and support options so she can decide autonomously."
+        },
+        "isRecommended": true,
+        "isBlockingError": false,
+        "feedbackTitle": {
+          "zh": "尊重自主評估｜以當事人需求為核心認識申請調查",
+          "en": "Autonomy Respected | Evaluating Investigation Application"
+        },
+        "feedbackPoints": [
+          {
+            "zh": "當事人親自評估「申請調查」時，承辦人應清楚說明申請資格、書面審查要件、調查流程與相關權益。",
+            "en": "When evaluating an Application for Investigation, the officer explains eligibility, intake review, timeline, and rights."
+          },
+          {
+            "zh": "不論小薰當下是否立即遞交申請書，先了解自身權益與程序安排都同等重要。",
+            "en": "Understanding one's rights and options is valuable regardless of whether a formal form is signed immediately."
+          }
+        ],
+        "scoreKey": "decision_2_channel",
+        "scoreDelta": { "procedural": 10, "rights": 10 },
+        "scoreReason": {
+          "zh": "陪同當事人了解申請調查的資格與完整程序，並保留她的自主決定權。",
+          "en": "Supported the affected student in reviewing application eligibility and procedures at her own pace."
+        },
+        "nextDialogueFollowup": [
+          {
+            "id": "d_2_1_b_fb1",
+            "speaker": "gec_officer",
+            "expression": "supportive",
+            "secondaryCharacter": "xiao_xun",
+            "secondaryExpression": "supportive",
+            "dialogue_zh": "好，我逐項跟你們說明受理審查、保密範圍與不服結果時的救濟程序。而且小薰，不論你今天是否立刻交件，你隨時都能在準備好之後再提出。",
+            "dialogue_en": "Great, let me walk you through intake review, confidentiality protections, and reconsideration rights. And remember, Xiao Xun, you can take your time and decide when you feel ready."
+          },
+          {
+            "id": "d_2_1_b_fb2",
+            "speaker": "xiao_xun",
+            "expression": "supportive",
+            "secondaryCharacter": "gec_officer",
+            "secondaryExpression": "supportive",
+            "dialogue_zh": "原來申請之後會有清楚的書面通知，也不會直接把我的名字公開給全班知道……聽完說明後我安心很多，接下來我想先確認手邊的對話紀錄該怎麼保存。",
+            "dialogue_en": "So there's a clear written notice and my privacy stays protected... Hearing how the process works makes me feel much calmer. Next, I want to learn how to properly keep the chat records."
+          }
+        ]
+      }
+    ],
+    "checkpoint": {
+      "id": "cp_3",
+      "title": {
+        "zh": "知識卡 03｜申請調查與檢舉之管道辨識",
+        "en": "Knowledge Card 03 | Application for Investigation vs. Reporting"
+      },
+      "subtitle": {
+        "zh": "CHECKPOINT 3",
+        "en": "CHECKPOINT 3"
+      },
+      "summary": {
+        "zh": "「申請調查」與「檢舉」依提出者身分與情境而異，並非對錯之分；充分了解權利後再由當事人自主選擇最為重要。",
+        "en": "Application for Investigation and Reporting differ by filer role and context rather than being 'right vs. wrong'; informed autonomy comes first."
+      },
+      "keyPoints": [
+        {
+          "zh": "申請調查主要由被害人（或法定代理人等）提出；檢舉可由知悉事件之第三人提出。",
+          "en": "Applications are filed by the affected person (or legal guardian); reports may be filed by knowledgeable third parties."
+        },
+        {
+          "zh": "兩者在後續書面通知、救濟資格與參與範圍上可能依現行法規有所差異，應以性平會最新說明為準。",
+          "en": "Rights to notices and appeals vary under current regulations—consult the GEC for exact statutory details."
+        }
+      ]
+    },
+    "sceneCompletionScoreKey": "scene_2_1_done",
+    "sceneCompletionProgress": 10,
+    "sceneCompletionReason": {
+      "zh": "完成性平會管道比較與程序權益選擇。",
+      "en": "Completed GEC procedural channel comparison and informed selection."
+    },
+    "next_scene": "scene_2_2"
+  },
+  {
+    "stage_id": "stage_2",
+    "stage_title": {
+      "zh": "第二階段｜性平會諮詢與申請調查",
+      "en": "Stage 2 | GEC Consultation & Investigation"
+    },
+    "scene_id": "scene_2_2",
+    "scene_number": "2.2",
+    "title": {
+      "zh": "性平會諮詢室：證據保全演練",
+      "en": "Consultation Room — Evidence Preservation"
+    },
+    "location": {
+      "zh": "性平會諮詢空間（白沙大樓 2F 窗口安排）",
+      "en": "GEC Consultation Space (Arranged via Baisha 2F)"
+    },
+    "mapLocationId": "consultation_room",
+    "background": "consultation_room",
+    "characters": ["xiao_yu", "xiao_xun", "gec_officer"],
+    "sceneDescription": {
+      "zh": "隨後，承辦人帶她們進入不對外開放的安靜諮詢空間，攤開筆記本，協助她們檢視LINE群組不當言論與宿舍排擠紀錄的留存方式。",
+      "en": "The officer brings them into a quiet, private consultation space to carefully review how to preserve the LINE group chat messages and dormitory exclusion records."
+    },
+    "dialogue": [
+      {
+        "id": "d_2_2_1",
+        "speaker": "xiao_xun",
+        "expression": "sad",
+        "secondaryCharacter": "gec_officer",
+        "secondaryExpression": "sympathetic",
+        "dialogue_zh": "老師，對方大多是在班上 LINE 群組留言嘲笑我，有時候還會在限時動態發隱射的圖。因為我越看越難過，前幾天不小心退出其中一個小群組，這樣是不是就沒辦法當證據了？",
+        "dialogue_en": "Teacher, most of their mocking messages were in our class LINE group, plus vague posts on social stories. I felt so awful that I left one of the side chats a few days ago—does that mean I lost all proof?"
+      },
+      {
+        "id": "d_2_2_2",
+        "speaker": "gec_officer",
+        "expression": "sympathetic",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "worried",
+        "dialogue_zh": "先別自責，很多人在壓力下都會想關閉通知或退群保護自己，這非常正常。先看看目前手機裡還留著的部分，以及小宇或其他知情同學那邊有沒有原始未刪減的畫面。",
+        "dialogue_en": "Don't blame yourself—muting or leaving a chat to protect your peace under stress is completely understandable. Let's check what records are still intact on your phone or if Xiao Yu has unaltered context."
+      },
+      {
+        "id": "d_2_2_3",
+        "speaker": "xiao_yu",
+        "expression": "thinking",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "worried",
+        "dialogue_zh": "我有在同一個大群組裡！昨晚我就先用手機把幾句最過份的文字複製貼到記事本了，還裁切掉其他同學的名字免得麻煩，這樣保存夠嗎？",
+        "dialogue_en": "I'm in that same main group! Last night I copied the worst text lines into my notes app and cropped out other names so we wouldn't drag people in—is that enough?"
+      },
+      {
+        "id": "d_2_2_4",
+        "speaker": "gec_officer",
+        "expression": "serious",
+        "secondaryCharacter": "xiao_yu",
+        "secondaryExpression": "surprised",
+        "dialogue_zh": "有心想幫忙是好事，不過要特別留意：只複製純文字或裁切掉頭像與時間，容易讓後續調查看不出『誰在什麼時間、對什麼上下文講了這句話』。另外，也千萬不要因為生氣就把截圖轉發到網路上公審。",
+        "dialogue_en": "I appreciate how careful you're trying to be, but copying plain text or cropping out sender names and timestamps makes it hard for investigators to verify who said what and in what context. And never post private screenshots publicly."
+      },
+      {
+        "id": "d_2_2_5",
+        "speaker": "gec_officer",
+        "expression": "supportive",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "thinking",
+        "dialogue_zh": "我們一起來做一次小練習，確認什麼才是安全、完整又合乎保密原則的證據保全方式。",
+        "dialogue_en": "Let's do a quick verification exercise together so we make sure every piece of evidence is preserved safely, completely, and confidentially."
+      }
+    ],
+    "interactiveActivity": "evidence_lab",
+    "postActivityDialogue": [
+      {
+        "id": "d_2_2_post1",
+        "speaker": "gec_officer",
+        "expression": "supportive",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "supportive",
+        "dialogue_zh": "做得很好！保留包含發話者名稱、日期時間與前後對話的完整截圖，加上原始匯出備份與時間地點備忘，同時不編輯也不外流，就是對事實最扎實的保護。",
+        "dialogue_en": "Well done! Keeping full screenshots with names, timestamps, and context—alongside raw backups and witness notes without altering or leaking them—protects both accuracy and privacy."
+      },
+      {
+        "id": "d_2_2_post2",
+        "speaker": "xiao_yu",
+        "expression": "happy",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "happy",
+        "dialogue_zh": "好險有先來問清楚！我等一下回去就把原本完整的群組聊天紀錄匯出備份一份給小薰自己保管，不隨便外傳。",
+        "dialogue_en": "I'm so glad we asked first! When we get back, I'll export the full unaltered chat backup safely for Xiao Xun to keep without sharing it anywhere else."
+      }
+    ],
+    "checkpoint": {
+      "id": "cp_4",
+      "title": {
+        "zh": "知識卡 04｜證據保全五大要點",
+        "en": "Knowledge Card 04 | Five Principles of Evidence Preservation"
+      },
+      "subtitle": {
+        "zh": "CHECKPOINT 4",
+        "en": "CHECKPOINT 4"
+      },
+      "summary": {
+        "zh": "保留完整對話上下文、原始資料備份、事件時間地點紀錄；不自行修改加工，也不任意散布。",
+        "en": "Preserve complete context, original backups, and event logs; never alter files or distribute private messages."
+      },
+      "keyPoints": [
+        {
+          "zh": "截圖需包含發言者名稱、日期時間與前後對話脈絡，而非單一句子的局部裁切。",
+          "en": "Screenshots should show speaker names, timestamps, and surrounding messages—not isolated crops."
+        },
+        {
+          "zh": "若為數位檔案，保留原始匯出檔或雲端備份，並記錄可能目擊同學與時間地點。",
+          "en": "Keep original digital exports/backups and log dates, locations, and possible witnesses."
+        }
+      ]
+    },
+    "sceneCompletionScoreKey": "scene_2_2_done",
+    "sceneCompletionProgress": 10,
+    "sceneCompletionReason": {
+      "zh": "完成數位對話證據保全互動演練。",
+      "en": "Completed the interactive digital evidence preservation lab."
+    },
+    "next_scene": "scene_3_1"
+  },
+  {
+    "stage_id": "stage_3",
+    "stage_title": {
+      "zh": "第三階段｜緊急保護措施申請與訪談",
+      "en": "Stage 3 | Interim Protective Measures & Interview"
+    },
+    "scene_id": "scene_3_1",
+    "scene_number": "3.1",
+    "title": {
+      "zh": "學務處與宿舍辦公室：申請保護措施",
+      "en": "Student Affairs & Housing Office — Protective Measures"
+    },
+    "location": {
+      "zh": "學務處住宿服務組（白沙大樓東側 1F）／宿舍輔導員",
+      "en": "Housing Services (Baisha East 1F) / Dorm Counselor"
+    },
+    "mapLocationId": "housing_office",
+    "background": "housing_office",
+    "characters": ["xiao_yu", "xiao_xun", "housing_counselor"],
+    "sceneDescription": {
+      "zh": "案件進入評估與處理期間，小薰在日常住宿與同堂課分組時仍然感到緊繃。小宇陪她前往白沙大樓東側一樓的學務處住宿服務組，與宿舍輔導員共同討論生活保護方案。",
+      "en": "While procedures unfold, Xiao Xun still feels tense in the dorm and shared classes. Xiao Yu accompanies her to Housing Services in Baisha East 1F to talk through practical daily support with the Housing Counselor."
+    },
+    "dialogue": [
+      {
+        "id": "d_3_1_1",
+        "speaker": "xiao_yu",
+        "expression": "worried",
+        "secondaryCharacter": "housing_counselor",
+        "secondaryExpression": "sympathetic",
+        "dialogue_zh": "輔導員您好，因為這段時間案件還在了解中，小薰每天晚上走回宿舍區或在走廊、同堂課上遇到那幾位同學時都很緊繃，我們想了解學校能提供哪些保護措施。",
+        "dialogue_en": "Hello Counselor. While the process is underway, Xiao Xun feels very tense walking back to the dorms at night or running into those classmates in hallways and classes. We'd like to know what protective measures are available."
+      },
+      {
+        "id": "d_3_1_2",
+        "speaker": "housing_counselor",
+        "expression": "supportive",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "worried",
+        "dialogue_zh": "你們來得很好。緊急或過渡性的保護措施，核心目的就是盡可能維護學生在處理期間的「受教權」與「住宿安全」，不讓壓力繼續干擾日常生活。",
+        "dialogue_en": "I'm glad you came. Interim protective measures are designed specifically to protect your right to education and residential safety during proceedings so stress doesn't keep disrupting daily life."
+      },
+      {
+        "id": "d_3_1_3",
+        "speaker": "xiao_xun",
+        "expression": "sad",
+        "secondaryCharacter": "housing_counselor",
+        "secondaryExpression": "sympathetic",
+        "dialogue_zh": "可是……輔導員，我跟小宇還有同樓層幾個室友感情很好，我不想感覺好像『是我做錯事才被迫搬走』，但如果通識課要分組報告我真的很怕跟對方同組……一定要全部重新調整嗎？",
+        "dialogue_en": "But Counselor... I'm really close with Xiao Yu and friends on our floor. I don't want to feel like 'I'm the one being forced to move out,' though I am terrified of being put in the same class project group with them. Do I have to change everything?"
+      },
+      {
+        "id": "d_3_1_4",
+        "speaker": "housing_counselor",
+        "expression": "supportive",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "supportive",
+        "dialogue_zh": "當然不用！保護措施不是懲罰當事人，也不是把所有變動都塞給你承擔。不論是住宿床位彈性、課堂分組與座位協調、或是夜間宿舍輔導員（晚間八點至隔日八點）的即時關懷，都可以只勾選你真正需要的部分；如果現在想先維持原狀也沒問題。",
+        "dialogue_en": "Not at all! Protective measures aren't a punishment, and you shouldn't bear all the disruption. Whether it's dorm flexibility, class group/seating adjustments, or night dorm counselor support (8 PM–8 AM), we tailor options around your real needs—and choosing to defer certain items is completely fine."
+      },
+      {
+        "id": "d_3_1_5",
+        "speaker": "xiao_yu",
+        "expression": "supportive",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "supportive",
+        "dialogue_zh": "太好了，這樣就不會為了追求形式安全而犧牲小薰原本的朋友圈。我們一起看過這張需求評估表，照你最舒服的方式勾選吧。",
+        "dialogue_en": "That's a huge relief—you won't lose your supportive floor community just to stay safe. Let's review this assessment sheet together and pick only what genuinely helps you."
+      }
+    ],
+    "interactiveActivity": "protective_measures",
+    "postActivityDialogue": [
+      {
+        "id": "d_3_1_post1",
+        "speaker": "housing_counselor",
+        "expression": "supportive",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "supportive",
+        "dialogue_zh": "好，我們已經記下你目前的偏好與需求。接下來住宿服務組與學務處會依實際課表與房位協調可行安排；如果過一陣子狀況改變，你隨時都能回來調整或新增協助項目。",
+        "dialogue_en": "Got it—we've recorded your preferences. Housing Services and Student Affairs will coordinate feasibility around your schedule and housing setup, and you can adjust these preferences anytime."
+      },
+      {
+        "id": "d_3_1_post2",
+        "speaker": "xiao_xun",
+        "expression": "happy",
+        "secondaryCharacter": "xiao_yu",
+        "secondaryExpression": "happy",
+        "dialogue_zh": "知道晚上也有宿舍輔導員可以聯繫，而且課堂分組能有彈性協助，我晚上終於敢安心睡覺了……謝謝輔導員，也謝謝小宇一直陪我跑這些流程。",
+        "dialogue_en": "Knowing night dorm counselors are reachable and class grouping can be adjusted makes me feel safe enough to actually sleep tonight... Thank you both so much."
+      }
+    ],
+    "checkpoint": {
+      "id": "cp_5",
+      "title": {
+        "zh": "知識卡 05｜緊急保護措施與需求自主",
+        "en": "Knowledge Card 05 | Interim Protective Measures & Student Autonomy"
+      },
+      "subtitle": {
+        "zh": "CHECKPOINT 5",
+        "en": "CHECKPOINT 5"
+      },
+      "summary": {
+        "zh": "保護措施旨在維護學習權與生活安全，應依當事人實際意願提出並經協調評估，不應把調整負擔全部轉嫁給當事人。",
+        "en": "Protective measures safeguard education and daily safety; they are assessed around the student's actual wishes without shifting undue burden onto them."
+      },
+      "keyPoints": [
+        {
+          "zh": "常見評估方向包含住宿床位彈性、課堂分組座位調整及校園接觸安全安排。",
+          "en": "Common options include dorm relocation flexibility, class/seating adjustments, and campus contact safety."
+        },
+        {
+          "zh": "當事人有權選擇暫不提出部分措施，學校亦須依實際狀況評估核可，並非自動核准或強制執行。",
+          "en": "Choosing to defer certain adjustments is completely valid; measures undergo feasibility assessment."
+        }
+      ]
+    },
+    "sceneCompletionScoreKey": "scene_3_1_done",
+    "sceneCompletionProgress": 15,
+    "sceneCompletionReason": {
+      "zh": "完成保護措施需求評估與彈性申請表單。",
+      "en": "Completed interim protective measures needs assessment."
+    },
+    "next_scene": "scene_3_2"
+  },
+  {
+    "stage_id": "stage_3",
+    "stage_title": {
+      "zh": "第三階段｜緊急保護措施申請與訪談",
+      "en": "Stage 3 | Interim Protective Measures & Interview"
+    },
+    "scene_id": "scene_3_2",
+    "scene_number": "3.2",
+    "title": {
+      "zh": "調查訪談室：陪伴者規範與多方觀點",
+      "en": "Interview Room — Companion Conduct & Multiple Perspectives"
+    },
+    "location": {
+      "zh": "性平調查訪談空間（保密獨立場地，依通知書為準）",
+      "en": "Confidential Investigation Interview Space (Per Notice)"
+    },
+    "mapLocationId": "interview_room",
+    "background": "interview_room",
+    "characters": ["xiao_yu", "xiao_xun", "committee_member", "other_student"],
+    "sceneDescription": {
+      "zh": "兩週後，調查小組安排了嚴謹且彼此錯開時段的個別訪談。小宇依小薰意願擔任陪同人員走進保密訪談室；在另一場次中，調查委員也獨立訪談了事件相關同學，釐清各方觀點。",
+      "en": "Two weeks later, the investigation committee schedules separate, confidential interviews. Xiao Yu enters the private interview room beside Xiao Xun as requested; in another session, the committee also meets separately with the other student involved."
+    },
+    "dialogue": [
+      {
+        "id": "d_3_2_1",
+        "speaker": "xiao_xun",
+        "expression": "worried",
+        "secondaryCharacter": "xiao_yu",
+        "secondaryExpression": "supportive",
+        "dialogue_zh": "（進門前小聲說）小宇，我等一下會不會講到一半忘記時間順序啊？你對這件事也很生氣，待會兒如果委員問問題，你……你會不會想幫我補充？",
+        "dialogue_en": "(Quietly outside the door) Xiao Yu, what if I freeze up and forget the order of events? You know how upsetting this has been—if I pause, are you supposed to jump in for me?"
+      },
+      {
+        "id": "d_3_2_2",
+        "speaker": "xiao_yu",
+        "expression": "supportive",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "worried",
+        "dialogue_zh": "深呼吸，我就在旁邊陪著你，不會走開。不過在訪談裡，親口講出經歷的是你自己的聲音，我會尊重程序，不會搶話也不會替你猜測。",
+        "dialogue_en": "Take a deep breath. I'll sit right beside you the whole time. In the interview, though, it needs to be your own voice—I won't interrupt or speak over you."
+      },
+      {
+        "id": "d_3_2_3",
+        "speaker": "committee_member",
+        "expression": "supportive",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "worried",
+        "dialogue_zh": "兩位同學請坐。小薰，請不用過度緊張。今天是事實釐清訪談，目前我們對事件尚未有任何預設立場。過程中你可以依照自己的記憶慢慢說，任何時候想喝水或暫停休息都可以提出。",
+        "dialogue_en": "Please have a seat. Xiao Xun, take your time. This is an impartial fact-finding interview—we hold no preconceptions before hearing everyone. Speak at your own pace, and feel free to ask for water or a break anytime."
+      },
+      {
+        "id": "d_3_2_4",
+        "speaker": "committee_member",
+        "expression": "serious",
+        "secondaryCharacter": "xiao_yu",
+        "secondaryExpression": "serious",
+        "dialogue_zh": "同時也向小宇同學提醒，陪同人員能在旁提供穩定情緒的支持，但依程序規範不得代為回答或干預提問。現在我們先請小薰談談群組與宿舍發生的經過……",
+        "dialogue_en": "And Xiao Yu, as a companion, your steady presence is welcome, though procedural guidelines require that you do not answer on the interviewee's behalf or steer the questioning. Xiao Xun, whenever you're ready, could you walk us through what happened?"
+      }
+    ],
+    "decisionTitle": {
+      "zh": "決策點 4｜調查訪談中的陪伴者立場",
+      "en": "Decision 4 | Proper Stance of a Companion in an Interview"
+    },
+    "decisionPrompt": {
+      "zh": "訪談開始後，小薰因為回憶當時在交誼廳被排擠的畫面而緊張停頓了幾秒，小宇此時應該採取什麼樣的陪伴行動？",
+      "en": "As the interview begins, Xiao Xun pauses nervously while recalling the dorm lounge exclusion. How should Xiao Yu act as her companion?"
+    },
+    "choices": [
+      {
+        "id": "dec4_a",
+        "label": {
+          "zh": "選項 A｜代為發言並要求處分",
+          "en": "Option A | Speak on Her Behalf & Demand Sanctions"
+        },
+        "text": {
+          "zh": "搶著替小薰回答問題，並對調查委員發表個人情緒評論：「她就是被那些人故意針對，你們直接處分他們就對了！」",
+          "en": "Answer questions on Xiao Xun's behalf and make emotional comments to the committee: \"They were clearly targeting her—you should just punish them right away!\""
+        },
+        "isRecommended": false,
+        "isBlockingError": true,
+        "feedbackTitle": {
+          "zh": "干擾調查程序 — 請重新調整陪伴者定位",
+          "en": "Interfering with Procedure — Adjust Companion Stance"
+        },
+        "feedbackPoints": [
+          {
+            "zh": "陪伴者應尊重當事人的表達空間，不應代替當事人回答事實問題。",
+            "en": "A companion must respect the interviewee's voice and never answer factual questions on their behalf."
+          },
+          {
+            "zh": "不應在訪談中發表情緒性評論或要求調查小組預先處分，以免影響程序公正性。",
+            "en": "Avoid emotional commentary or demanding premature punishment during an impartial inquiry."
+          }
+        ],
+        "nextDialogueFollowup": [
+          {
+            "id": "d_3_2_a_fb",
+            "speaker": "committee_member",
+            "expression": "serious",
+            "secondaryCharacter": "xiao_yu",
+            "secondaryExpression": "worried",
+            "dialogue_zh": "小宇同學，我們理解你關心朋友的心情，但訪談必須由小薰依照自己的記憶親口陳述，也請避免代替發言或預先下判斷。",
+            "dialogue_en": "Xiao Yu, we appreciate your care for your friend, but Xiao Xun must share her own recollection in her own words without interruptions or premature conclusions."
+          }
+        ]
+      },
+      {
+        "id": "dec4_b",
+        "label": {
+          "zh": "選項 B｜靜靜陪伴與眼神支持",
+          "en": "Option B | Quiet Presence & Reassurance"
+        },
+        "text": {
+          "zh": "靜靜坐在小薰身旁提供心理支持，輕輕點頭給予安撫與眼神確認，讓小薰按照自己的節奏說出經歷。",
+          "en": "Sit quietly beside Xiao Xun to offer calm emotional support, giving gentle reassurance so she can speak at her own pace."
+        },
+        "isRecommended": true,
+        "isBlockingError": false,
+        "feedbackTitle": {
+          "zh": "成熟陪伴展現｜支持而非代勞",
+          "en": "Mature Support | Presence Without Taking Over"
+        },
+        "feedbackPoints": [
+          {
+            "zh": "良好的陪伴不代表替當事人發言，而是讓當事人能夠在安心的氛圍中按照自己的步調表達。",
+            "en": "Good support never speaks over the person—it creates steady reassurance so she can express herself in her own words."
+          },
+          {
+            "zh": "程序合規性 +15 · 當事人權益保障 +15",
+            "en": "Procedural Compliance +15 · Victim Rights Protection +15"
+          }
+        ],
+        "scoreKey": "decision_4_companion",
+        "scoreDelta": { "procedural": 15, "rights": 15 },
+        "scoreReason": {
+          "zh": "在訪談室中安靜陪伴、尊重當事人陳述空間與調查程序規範。",
+          "en": "Maintained proper companion conduct during the interview, respecting both the speaker and due process."
+        },
+        "nextDialogueFollowup": [
+          {
+            "id": "d_3_2_b_fb1",
+            "speaker": "xiao_xun",
+            "expression": "supportive",
+            "secondaryCharacter": "xiao_yu",
+            "secondaryExpression": "supportive",
+            "dialogue_zh": "（深呼吸後看著小宇點點頭，語氣逐漸平穩）謝謝你坐在旁邊……委員您好，我整理好思緒了，我可以開始說明從十月初到上週群組與宿舍發生的事情。",
+            "dialogue_en": "(Takes a steady breath, glances at Xiao Yu, and speaks calmly) Thank you for sitting beside me... Committee Member, I'm ready to walk through what happened in the group chat and dorm from early October onward."
+          },
+          {
+            "id": "d_3_2_b_fb2",
+            "speaker": "committee_member",
+            "expression": "supportive",
+            "secondaryCharacter": "xiao_xun",
+            "secondaryExpression": "default",
+            "dialogue_zh": "很好，謝謝你清楚且冷靜地說明。接下來我們也會提醒你本案的保密規範，保障雙方在調查期間都不受到額外揣測或打擾。",
+            "dialogue_en": "Thank you for sharing clearly and calmly. We will also walk through confidentiality protections so neither side faces outside speculation while the review continues."
+          }
+        ]
+      }
+    ],
+    "postActivityDialogue": [
+      {
+        "id": "d_3_2_c8_intro",
+        "speaker": "narrator",
+        "expression": "default",
+        "dialogue_zh": "【另一場次獨立訪談｜調查程序中的不同視角】\n依循公平、雙向陳述與保密原則，調查委員於不同時段亦獨立訪談了事件相關同學，向其說明程序原則、應如實陳述、保密義務，以及「行為意圖」與「行為影響」之差異。",
+        "dialogue_en": "[Separate Confidential Interview | Another Perspective in the Process]\nFollowing principles of fairness and confidentiality, the committee also interviews the other student involved separately—explaining truthfulness, confidentiality, and intent vs. impact."
+      },
+      {
+        "id": "d_3_2_c8_1",
+        "speaker": "other_student",
+        "expression": "surprised",
+        "secondaryCharacter": "committee_member",
+        "secondaryExpression": "serious",
+        "dialogue_zh": "老實說，收到訪談通知的時候我超傻眼……我們平常在群組本來就會互開玩笑、講話比較嘴，我又沒有真的討厭她或想逼她退宿，有必要搞到來性平會這麼嚴重嗎？",
+        "dialogue_en": "Honestly, I was shocked when I got the interview notice... Everyone jokes around and teases each other in our group chat. I don't hate her or want to drive her out of the dorm—did it really need to escalate to a GEC interview?"
+      },
+      {
+        "id": "d_3_2_c8_2",
+        "speaker": "committee_member",
+        "expression": "serious",
+        "secondaryCharacter": "other_student",
+        "secondaryExpression": "confused",
+        "dialogue_zh": "首先請放心，在整個調查完成與正式認定前，委員會不會預先認定任何一方已構成違規。不過我們想請你思考：當幾個人一起在群組反覆拿某個人的性別氣質取笑、甚至在分組時刻意避開對方，站在當事人的位置會是什麼感受？",
+        "dialogue_en": "First, please know that no finding of responsibility is made before the inquiry concludes. Still, pause and consider: when several peers repeatedly laugh at someone's gender expression in a chat and exclude them from groups, how does that land on the receiving end?"
+      },
+      {
+        "id": "d_3_2_c8_3",
+        "speaker": "other_student",
+        "expression": "sad",
+        "secondaryCharacter": "committee_member",
+        "secondaryExpression": "sympathetic",
+        "dialogue_zh": "我那時候只覺得……大家都在笑，如果我不跟著附和好像很掃興。我沒想過她會因此連回宿舍都害怕……可是我真的不是故意的啊。",
+        "dialogue_en": "At the time I just felt like... everyone else was laughing, and not joining in felt awkward. I never imagined she'd be scared to even come back to her dorm... I truly didn't mean to hurt her."
+      },
+      {
+        "id": "d_3_2_c8_4",
+        "speaker": "committee_member",
+        "expression": "serious",
+        "secondaryCharacter": "other_student",
+        "secondaryExpression": "thinking",
+        "dialogue_zh": "「沒有惡意」與「行為實際造成的影響」是兩回事。也提醒你，訪談結束後請嚴守保密義務，不要回宿舍或群組打聽、議論誰說了什麼或責怪對方，才能維持公平且安全的校園環境。",
+        "dialogue_en": "Lack of malicious intent and real-world impact are two different things. Also remember that confidentiality binds everyone after this interview—do not gossip, probe who spoke, or blame anyone in the dorm or group chat."
+      },
+      {
+        "id": "d_3_2_c8_5",
+        "speaker": "other_student",
+        "expression": "thinking",
+        "secondaryCharacter": "committee_member",
+        "secondaryExpression": "supportive",
+        "dialogue_zh": "……我懂了。原來一句『只是開玩笑』真的可能讓人承受很大壓力。我會照實說明當時的狀況，也會守住保密規定，不會再去群組或宿舍多說什麼。",
+        "dialogue_en": "...I understand now. Saying 'it's just a joke' can still put real weight on someone. I'll share the facts honestly, respect confidentiality, and won't stir anything up in the dorm or chat."
+      }
+    ],
+    "checkpoint": {
+      "id": "cp_6",
+      "title": {
+        "zh": "知識卡 06｜訪談陪伴分寸與「意圖 vs. 影響」",
+        "en": "Knowledge Card 06 | Companion Conduct & Intent vs. Impact"
+      },
+      "subtitle": {
+        "zh": "CHECKPOINT 6",
+        "en": "CHECKPOINT 6"
+      },
+      "summary": {
+        "zh": "陪伴者不代替發言；調查完成前不預先認定責任；且須區分「沒有惡意」與「行為實際造成的傷害」。",
+        "en": "Companions never speak over interviewees; no responsibility is declared before inquiry concludes; lack of malice does not erase real harm."
+      },
+      "keyPoints": [
+        {
+          "zh": "在調查訪談中，陪伴者的穩定在場比搶先表達意見更能幫助當事人。",
+          "en": "Quiet, steady presence supports the interviewee far better than speaking on their behalf."
+        },
+        {
+          "zh": "面對「只是開玩笑」的防衛反應，教育與程序應引導反思行為界線與真實影響，而非單純貼上反派標籤。",
+          "en": "Rather than villainizing peers, fair process clarifies boundaries and distinguishes intent from real-world impact."
+        }
+      ]
+    },
+    "sceneCompletionScoreKey": "scene_3_2_done",
+    "sceneCompletionProgress": 15,
+    "sceneCompletionReason": {
+      "zh": "完成調查訪談陪伴者演練並理解多方觀點。",
+      "en": "Completed interview companion exercise and multi-perspective dialogue."
+    },
+    "next_scene": "scene_4_1"
+  },
+  {
+    "stage_id": "stage_4",
+    "stage_title": {
+      "zh": "第四階段｜流程總覽、時間軸檢核與轉介輔導",
+      "en": "Stage 4 | Summary, Timeline Audit & Counseling Referral"
+    },
+    "scene_id": "scene_4_1",
+    "scene_number": "4.1",
+    "title": {
+      "zh": "學生諮商中心：轉介心理輔導與持續陪伴",
+      "en": "Counseling Center — Ongoing Psychological Support"
+    },
+    "location": {
+      "zh": "學生心理輔導與諮商中心（綜合中心 2F）",
+      "en": "Student Counseling Center (Comprehensive Center 2F)"
+    },
+    "mapLocationId": "counseling_center",
+    "background": "counseling_center",
+    "characters": ["xiao_yu", "xiao_xun", "student_counselor"],
+    "sceneDescription": {
+      "zh": "午後陽光灑過圖資大樓旁的綠地。走完前面繁複的行政諮詢與訪談後，小宇陪著小薰來到綜合中心二樓的學生心理輔導與諮商中心。",
+      "en": "Warm afternoon sun rests across the campus lawn. After wrapping up administrative consultations and interviews, Xiao Yu accompanies Xiao Xun to the Student Counseling Center on Comprehensive Center 2F."
+    },
+    "dialogue": [
+      {
+        "id": "d_4_1_1",
+        "speaker": "student_counselor",
+        "expression": "sympathetic",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "supportive",
+        "dialogue_zh": "小宇、小薰，這段日子辛苦你們了。走完校安通報、性平諮詢、保護措施與訪談只是外在制度的一部分；心裡的疲憊與自我懷疑，同樣值得被好好接住。",
+        "dialogue_en": "Xiao Yu and Xiao Xun, you've both carried a lot these past weeks. Walking through reports, consultations, protective measures, and interviews is only the external framework—your emotional fatigue deserves gentle care too."
+      },
+      {
+        "id": "d_4_1_2",
+        "speaker": "xiao_xun",
+        "expression": "happy",
+        "secondaryCharacter": "xiao_yu",
+        "secondaryExpression": "supportive",
+        "dialogue_zh": "謝謝小宇一直陪著我……如果沒有你那天晚上先停下來聽我說、再陪我認識白沙大樓裡這些單位，我一個人根本不敢跨進任何一間辦公室。",
+        "dialogue_en": "Thank you, Xiao Yu, for staying beside me through all of it... If you hadn't paused to listen that night and walked me into those offices in Baisha Building, I never would have dared enter alone."
+      },
+      {
+        "id": "d_4_1_3",
+        "speaker": "xiao_yu",
+        "expression": "worried",
+        "secondaryCharacter": "student_counselor",
+        "secondaryExpression": "sympathetic",
+        "dialogue_zh": "其實我也要跟老師坦白……這幾週我雖然一直想當個冷靜的陪伴者，但半夜有時候也會擔心自己是不是哪句話沒說好，或覺得自己也跟著有點緊繃。",
+        "dialogue_en": "Honestly, Counselor, I have to admit something too... Even though I tried to stay calm for her, some nights I worried about saying the wrong thing, and I felt pretty worn out myself."
+      },
+      {
+        "id": "d_4_1_4",
+        "speaker": "student_counselor",
+        "expression": "supportive",
+        "secondaryCharacter": "xiao_yu",
+        "secondaryExpression": "supportive",
+        "dialogue_zh": "小宇說得非常真實。陪伴者不是沒有情緒的超人，也需要適度的界線與喘息空間。而且校內的心理諮商資源不是等到撐不下去才能使用，也不會因為行政程序結束就畫下句點。我們先一起聊聊接下來希望的生活支持節奏吧。",
+        "dialogue_en": "Thank you for being so honest, Xiao Yu. Supporters aren't superhuman—you deserve healthy boundaries and support too. Campus counseling isn't reserved only for crises, nor does it end when paperwork closes. Let's reflect on ongoing support together."
+      }
+    ],
+    "interactiveActivity": "counseling_reflection",
+    "postActivityDialogue": [
+      {
+        "id": "d_4_1_post1",
+        "speaker": "student_counselor",
+        "expression": "happy",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "happy",
+        "dialogue_zh": "不管未來在學習、宿舍生活還是情緒調適上有任何起伏，綜合中心二樓隨時都有專業心理師願意陪你們一起整理步調。",
+        "dialogue_en": "Whenever ups and downs arise in classes, dorm life, or emotions, our counselors here on Comprehensive Center 2F are always ready to help you find steady footing."
+      },
+      {
+        "id": "d_4_1_post2",
+        "speaker": "xiao_yu",
+        "expression": "supportive",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "supportive",
+        "dialogue_zh": "我現在終於深刻體會到，真正的幫助不是替小薰做完所有決定，而是讓她知道不論走哪一條路，朋友與校園支持網絡都在這裡陪著她。",
+        "dialogue_en": "I truly understand now that real help isn't making every choice for Xiao Xun—it's making sure she knows friends and campus care networks are standing right beside her."
+      }
+    ],
+    "checkpoint": {
+      "id": "cp_7",
+      "title": {
+        "zh": "知識卡 07｜心理支持與長期輔導資源",
+        "en": "Knowledge Card 07 | Psychological Support & Ongoing Care"
+      },
+      "subtitle": {
+        "zh": "CHECKPOINT 7",
+        "en": "CHECKPOINT 7"
+      },
+      "summary": {
+        "zh": "心理支持不應只是行政流程後的附加選項，而是隨時都能陪伴學生找回安全感與生活節奏的重要資源。",
+        "en": "Psychological support is not an optional afterthought—it is an accessible, ongoing resource for rebuilding safety and rhythm."
+      },
+      "keyPoints": [
+        {
+          "zh": "不必等到身心承受極限才前往諮商中心；及早建立支持網絡有助於穩定日常學習。",
+          "en": "You never have to wait for a breaking point to seek counseling; early support stabilizes daily life."
+        },
+        {
+          "zh": "陪伴者自身也需要留意情緒界線與適度休息，必要時同樣可使用校內輔導資源。",
+          "en": "Supporters also deserve care, healthy boundaries, and access to counseling resources."
+        }
+      ]
+    },
+    "sceneCompletionScoreKey": "scene_4_1_done",
+    "sceneCompletionProgress": 5,
+    "sceneCompletionReason": {
+      "zh": "完成學生諮商中心轉介與心理支持探索。",
+      "en": "Completed Counseling Center referral and emotional support reflection."
+    },
+    "next_scene": "scene_4_2"
+  },
+  {
+    "stage_id": "stage_4",
+    "stage_title": {
+      "zh": "第四階段｜流程總覽、時間軸檢核與轉介輔導",
+      "en": "Stage 4 | Summary, Timeline Audit & Counseling Referral"
+    },
+    "scene_id": "scene_4_2",
+    "scene_number": "4.2",
+    "title": {
+      "zh": "系統結算與動態控制台",
+      "en": "System Summary & Dynamic Review Dashboard"
+    },
+    "location": {
+      "zh": "校園流程總覽控制台",
+      "en": "Campus Process Summary Dashboard"
+    },
+    "mapLocationId": "counseling_center",
+    "background": "counseling_center",
+    "characters": ["xiao_yu", "xiao_xun"],
+    "sceneDescription": {
+      "zh": "夕陽餘暉落在進德校區草坪與白沙大樓之間。從深夜宿舍房間的一句關心出發，走過校安中心、性平會、住宿服務組、訪談室到諮商中心——整段陪伴旅程已完整記錄下來。",
+      "en": "Warm evening light settles across the Jinde Campus lawn. From a late-night check-in in the dorm to Campus Safety, GEC, Housing Services, the Interview Room, and Counseling—your journey is ready to review."
+    },
+    "dialogue": [
+      {
+        "id": "d_4_2_1",
+        "speaker": "xiao_xun",
+        "expression": "happy",
+        "secondaryCharacter": "xiao_yu",
+        "secondaryExpression": "happy",
+        "dialogue_zh": "小宇，回頭看這段從深夜宿舍到走進白沙大樓跟綜合中心的路，雖然一開始真的很害怕，但因為有你一路尊重我的決定、陪我認識每一項權益，我現在安心多了。",
+        "dialogue_en": "Xiao Yu, looking back from that first night in the dorm to walking into Baisha Building and the Comprehensive Center—it felt terrifying at first, yet having you respect my choices every step made all the difference."
+      },
+      {
+        "id": "d_4_2_2",
+        "speaker": "xiao_yu",
+        "expression": "happy",
+        "secondaryCharacter": "xiao_xun",
+        "secondaryExpression": "happy",
+        "dialogue_zh": "我也在這段旅程裡學到很多——原來真正的陪伴不是替別人衝鋒陷陣，而是守住界線、把資訊與選擇權溫柔地交回對方手上。現在我們一起來看看整段流程的學習成果、時間軸與專屬結局吧！",
+        "dialogue_en": "I learned just as much along the way—that real companionship isn't charging ahead for someone, but honoring boundaries and placing clarity and choice gently in their hands. Let's review our journey summary, timeline, and ending!"
+      }
+    ],
+    "sceneCompletionScoreKey": "scene_4_2_done",
+    "sceneCompletionProgress": 5,
+    "sceneCompletionReason": {
+      "zh": "完成全流程回顧與最終學習結算。",
+      "en": "Completed full process walkthrough and final review."
+    },
+    "next_scene": null
+  }
+]

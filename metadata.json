@@ -1,0 +1,8 @@
+{
+  "name": "說出口之後 After The Truth",
+  "description": "校園性別平等事件互動式文字 RPG 模擬器｜An interactive bilingual educational visual novel & campus process simulator for gender equality awareness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
